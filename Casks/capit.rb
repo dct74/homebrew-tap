@@ -1,6 +1,6 @@
 cask "capit" do
-  version "1.5.8"
-  sha256 "6e140eeaeb92783749c7c9565f44b3bf169ea0f15a4416b03b3eb5206c423584"
+  version "1.5.9"
+  sha256 "5193cc33416d07b69443b8eb113674188ef281e6ba4f00337aa860b312297694"
 
   url "https://github.com/dct74/capit/releases/download/v#{version}/Capit-#{version}.zip"
   name "Capit"
