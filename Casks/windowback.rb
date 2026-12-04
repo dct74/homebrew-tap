@@ -27,6 +27,9 @@ cask "windowback" do
     WindowBack needs Accessibility permission to move other apps' windows:
     System Settings → Privacy & Security → Accessibility.
 
+    If macOS refuses the first launch (the app is ad-hoc signed, not notarized):
+      xattr -dr com.apple.quarantine "#{appdir}/WindowBack.app"
+
     Rebuilt/ad-hoc signed builds change their code signature, so the permission
     has to be re-granted after every `brew upgrade`.
   EOS
