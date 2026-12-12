@@ -1,6 +1,6 @@
 cask "windowback" do
-  version "0.2.3"
-  sha256 "c6ef22eaa35d123a01fe925faf02c798bc7837281ce81443e230851b9080711c"
+  version "0.2.4"
+  sha256 "21468d2129cd89b6b94fd8213a98031e08bf1e03e31d90370cc089cfd4c360d2"
 
   url "https://github.com/dct74/WindowBack/releases/download/v#{version}/WindowBack-#{version}.zip"
   name "WindowBack"
