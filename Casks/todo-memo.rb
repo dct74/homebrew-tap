@@ -1,6 +1,6 @@
 cask "todo-memo" do
-  version "0.1.1"
-  sha256 "e11bce221159ada87ab0d34b1003d5c1ef36a83fc3ada201044e779084d9abfb"
+  version "0.2.0"
+  sha256 "51d7cfec2c518ffced62e672199c3b3c13293d55967f18d046bbb2012518aac9"
 
   url "https://github.com/dct74/todo-memo/releases/download/v#{version}/TodoMemo-#{version}.zip"
   name "TodoMemo"
