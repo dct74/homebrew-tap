@@ -1,6 +1,6 @@
 cask "cliphistory" do
-  version "1.7.6"
-  sha256 "71afe5a899849fac0718f25048725602eec5101b87e3b7fb9b8dbd27465d57a1"
+  version "1.7.7"
+  sha256 "1aa1903cd1a62e69353f566e8a8cfbe52e0d1ebf3745387d1dce774941702086"
 
   url "https://github.com/dct74/ClipHistory/releases/download/v#{version}/ClipHistory.dmg"
   name "ClipHistory"
